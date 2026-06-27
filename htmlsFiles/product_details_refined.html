@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Artisanal Wellness Elixir | PAW &amp; COUTURE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Manrope:wght@600;700;800&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-on-surface": "#f3f0ef",
+                    "secondary-container": "#fed65b",
+                    "on-primary-fixed-variant": "#36485b",
+                    "error-container": "#ffdad6",
+                    "surface-variant": "#e5e2e1",
+                    "tertiary-container": "#3d3d38",
+                    "tertiary-fixed": "#e5e2db",
+                    "secondary-fixed-dim": "#e9c349",
+                    "secondary-fixed": "#ffe088",
+                    "outline": "#74777d",
+                    "background": "#fcf9f8",
+                    "surface-container-highest": "#e5e2e1",
+                    "surface-container-low": "#f6f3f2",
+                    "primary-fixed": "#d1e4fb",
+                    "on-primary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "inverse-surface": "#313030",
+                    "primary-fixed-dim": "#b5c8df",
+                    "tertiary-fixed-dim": "#c9c6c0",
+                    "on-tertiary-fixed-variant": "#474742",
+                    "on-primary-container": "#96a9be",
+                    "surface-bright": "#fcf9f8",
+                    "surface-dim": "#dcd9d9",
+                    "secondary": "#735c00",
+                    "outline-variant": "#c4c6cd",
+                    "surface": "#fcf9f8",
+                    "on-surface-variant": "#43474c",
+                    "on-surface": "#1c1b1b",
+                    "primary-container": "#2c3e50",
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "inverse-primary": "#b5c8df",
+                    "surface-container-high": "#eae7e7",
+                    "surface-container-lowest": "#ffffff",
+                    "primary": "#162839",
+                    "surface-container": "#f0eded",
+                    "on-secondary-container": "#745c00",
+                    "on-primary-fixed": "#091d2e",
+                    "tertiary": "#272723",
+                    "on-background": "#1c1b1b",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#a9a7a1",
+                    "on-secondary-fixed": "#241a00",
+                    "on-secondary-fixed-variant": "#574500",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#1c1c18"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "80px",
+                    "md": "24px",
+                    "sm": "12px",
+                    "margin-mobile": "16px",
+                    "xs": "4px",
+                    "gutter": "24px",
+                    "lg": "48px",
+                    "margin-desktop": "64px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Manrope"],
+                    "body-md": ["Inter"],
+                    "label-sm": ["JetBrains Mono"],
+                    "display-lg": ["Manrope"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .scrolled-nav {
+            background-color: rgba(252, 249, 248, 0.8);
+            backdrop-filter: blur(12px);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(8px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-surface dark:bg-surface-container shadow-[0px_4px_20px_rgba(44,62,80,0.04)] transition-all duration-300" id="main-nav">
+<div class="flex justify-between items-center w-full px-margin-desktop py-md max-w-[1440px] mx-auto">
+<div class="text-headline-lg font-display-lg font-bold text-primary dark:text-primary-fixed">PAW &amp; COUTURE</div>
+<div class="hidden md:flex items-center gap-lg">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-body-md text-body-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Dogs</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-body-md text-body-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Cats</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-body-md text-body-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Birds</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-body-md text-body-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Small Pets</a>
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 font-body-md text-body-md" href="#">Pharmacy</a>
+</div>
+<div class="flex items-center gap-sm">
+<button class="p-base hover:bg-surface-container rounded-full transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant">person</span>
+</button>
+<button class="p-base hover:bg-surface-container rounded-full transition-colors relative">
+<span class="material-symbols-outlined text-on-surface-variant">shopping_cart</span>
+<span class="absolute top-1 right-1 w-2 h-2 bg-secondary rounded-full"></span>
+</button>
+<button class="md:hidden p-base">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-xl px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto">
+<!-- Breadcrumbs -->
+<nav class="flex items-center gap-xs mb-lg overflow-x-auto whitespace-nowrap scrollbar-hide">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Shop</span>
+<span class="material-symbols-outlined text-[16px] text-outline">chevron_right</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pharmacy</span>
+<span class="material-symbols-outlined text-[16px] text-outline">chevron_right</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">Artisanal Wellness Elixir</span>
+</nav>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl">
+<!-- Image Gallery Section -->
+<div class="lg:col-span-7 flex flex-col gap-md">
+<div class="relative group aspect-square rounded-lg overflow-hidden bg-surface-container shadow-[0px_4px_20px_rgba(44,62,80,0.04)]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A high-end, studio-shot product photograph of a luxury amber glass bottle with a minimalist white label reading 'Artisanal Wellness Elixir'. The bottle is set against a soft, creamy background with elegant shadows and a sprig of fresh lavender. The lighting is soft and diffused, creating a premium heritage aesthetic consistent with PAW &amp; COUTURE's sophisticated brand." id="main-product-image" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxSjacsYVfC9dPobyrMjO70T1Hj0O4rH3M5-wqmmJy1Z6GapDTxw5nEV2QkH-uB7J1Vk5WpyHdv_NidDi8jZBiSb6AF2i_aiZJKmKdq1czpkqJO317fCr53V1tF_KTkuk3GUBVxkrDq3GpvU9A3kXTW70HDyf0Y1NYHFbzrbiOv4RS47Yh_loEf8rz37hrEdS_mUdWNnkc2XsOBzDR0aIV4mmXuzyPnrqop-oVSL5nRBImr5W3vuqvlfAyfriTjEU6I38ZMaXCxbZG"/>
+<div class="absolute top-md left-md">
+<span class="bg-secondary-container text-on-secondary-container px-md py-xs rounded-full font-label-sm text-label-sm uppercase tracking-wider shadow-sm">Heritage Edition</span>
+</div>
+</div>
+<div class="grid grid-cols-4 gap-md">
+<button class="aspect-square rounded-DEFAULT overflow-hidden border-2 border-primary hover:opacity-80 transition-all duration-200" onclick="updateImage(0)">
+<img class="w-full h-full object-cover" data-alt="A close-up macro shot of the Artisanal Wellness Elixir's liquid texture being dispensed from a glass dropper. The golden liquid looks viscous and pure, illuminated by warm sunlight in a minimalist white-walled room. The aesthetic is clean and medical yet luxurious, highlighting the organic quality of the product." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUBJIii2zncgavZW34JrEVTbaxDcJnkp8fvi0T8z1CRmgaWnDmxlkNKSBpkpDwZkzKLtj_upBcgHcRh01GGPdY7rjXxfrdSw33ow19ys5WdRCk5EUfOFdvU4QNz_hwM4Jhr23efOdtbOTTVzSB91v9labZH9b55JcqUz8kfYYYEqYnufUls6o0kMRLiiwikom2clGyKdskBusATzbX8pzuMkTqif0JW8YPRCnehOnn_UdVtIlt2CFvSkLFy-c3P2jLr-IbZHfMPFTg"/>
+</button>
+<button class="aspect-square rounded-DEFAULT overflow-hidden border-2 border-transparent hover:border-outline-variant transition-all duration-200" onclick="updateImage(1)">
+<img class="w-full h-full object-cover" data-alt="An atmospheric lifestyle shot of a well-groomed golden retriever sitting calmly next to a marble countertop where the Artisanal Wellness Elixir bottle stands. Soft morning light streams through a nearby window, casting long shadows. The setting is a modern, high-end residential interior with neutral tones and clean lines." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0rILPmFk182cKFsDKtU1boC2gNr4aqMhHvaBvuxcrk0NQ6FZaljUxORIUrAkI1aMcZFFbbZqS8OvZdxgu8kknuxTijx56tvpjhnM5H4uNn2lgIKI76I1Pz5SlAU2bAZz9IBTI89qVSDHGN8z6GEXC4Vx19Yuw2CsQRGKJlajvOizZiR2-GXlzqL2PjYTrMDBhKVpFbHPDqkqRQhERpAYJadHnjC2OUm_zzFMbe_3Wl_lsaoCSoGDHhwcKoMCiQoTJ-AE2GOXIoVsK"/>
+</button>
+<button class="aspect-square rounded-DEFAULT overflow-hidden border-2 border-transparent hover:border-outline-variant transition-all duration-200" onclick="updateImage(2)">
+<img class="w-full h-full object-cover" data-alt="A detailed shot of the ingredients used in the Artisanal Wellness Elixir, featuring dried organic herbs, cold-pressed oils, and a small wooden spoon on a textured linen surface. The color palette is earthy and grounded with muted greens and soft browns, emphasizing the 100% organic and vet-approved nature of the elixir." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsIGAZhNldGG6VIa-VSbExVFDhaztcBw-UFPo5FidC-tO3sI4pLxEjKeU7iIG2YRckvK38GldfTEU5LYyM961ROwVXmPLsmRc_NW-tlPWxwQwXhL0bZ-bQ3HIspGatkWGW6u0N_elcjJf9XvWCPI0XkftuObo95eKvhfZ-TS_mii5oYDiEP3vqKdoIpuof1C8NKUR5qGaLvd-JMDz9YEd_F9TbUzoaBmJzloK4g9iocMDxpOZ09fxmoe2A-yhmvtyS_JxI9kL7xd4P"/>
+</button>
+<button class="aspect-square rounded-DEFAULT overflow-hidden border-2 border-transparent hover:border-outline-variant transition-all duration-200" onclick="updateImage(3)">
+<img class="w-full h-full object-cover" data-alt="A minimalist packaging layout showing the Artisanal Wellness Elixir bottle alongside its premium cardboard box. The box features debossed typography and a subtle textured finish. The entire scene is shot from a top-down perspective on a light grey stone surface, conveying high-end digital craftsmanship and reliability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg88w9ZHU2HUgvsWJ5oRAlHu5ROhEugDlydbhT0p0JCFKKlhk8D6Ze2uYW4QEqreFRmhBNOiPsnVj2J0uhrsTVi6sU2c1q_qocF3XOTjyqrHhzjfBhET_79-R1y4Tr_QprnMAo74Nmi_vzJcef1g31TQu5kgjhSNJwIc0s33VCrkd1TUVkLVHXs8JiYnhPataul2QYPWCr343RpmGktXEk3IAOh5o5l0xQdt9BX5QZ1RzEQsIteiagcB0FWnv1MPEmzVnfYFUJJ72k"/>
+</button>
+</div>
+</div>
+<!-- Product Details Section -->
+<div class="lg:col-span-5 flex flex-col gap-lg">
+<div class="space-y-sm">
+<div class="flex items-center gap-sm">
+<span class="flex items-center gap-xs px-sm py-xs bg-surface-container-low rounded-full text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-secondary">verified</span>
+                            In Stock
+                        </span>
+<div class="flex gap-xs">
+<span class="material-symbols-outlined text-secondary-fixed-dim fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-fixed-dim fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-fixed-dim fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-fixed-dim fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-fixed-dim fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant ml-xs">(48 Reviews)</span>
+</div>
+</div>
+<h1 class="font-display-lg text-display-lg text-primary">Artisanal Wellness Elixir</h1>
+<p class="text-headline-lg font-headline-lg text-primary-container">$84.00</p>
+</div>
+<div class="space-y-md">
+<p class="text-on-surface-variant font-body-md text-body-md leading-relaxed">
+                        A masterfully curated blend of ancestral botanical extracts and modern clinical science. Designed to revitalize the spirit and physical vitality of your most cherished companions through cold-pressed purity.
+                    </p>
+<!-- Heritage Insight -->
+<div class="bg-surface-container-low p-lg rounded-lg border-l-4 border-secondary relative overflow-hidden">
+<span class="material-symbols-outlined absolute -top-2 -right-2 text-surface-container opacity-20 text-[120px]">format_quote</span>
+<p class="font-body-md text-body-md italic text-tertiary-container relative z-10">
+                            "True wellness is a legacy passed down through generations of care. Our Elixir honors the kinship between human and nature."
+                        </p>
+<p class="font-label-sm text-label-sm mt-md uppercase text-secondary font-bold">— Heritage Insight</p>
+</div>
+</div>
+<!-- Quality Markers -->
+<div class="flex flex-wrap gap-md py-md border-y border-outline-variant">
+<div class="flex items-center gap-sm">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">eco</span>
+</div>
+<span class="font-label-sm text-label-sm font-bold">100% ORGANIC</span>
+</div>
+<div class="flex items-center gap-sm">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">medical_services</span>
+</div>
+<span class="font-label-sm text-label-sm font-bold">VET-APPROVED</span>
+</div>
+<div class="flex items-center gap-sm">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">science</span>
+</div>
+<span class="font-label-sm text-label-sm font-bold">CLINICALLY TESTED</span>
+</div>
+</div>
+<!-- CTAs -->
+<div class="flex flex-col gap-md">
+<div class="flex items-center gap-md">
+<div class="flex items-center border border-outline rounded-full px-md py-sm">
+<button class="p-xs hover:text-secondary"><span class="material-symbols-outlined text-[20px]">remove</span></button>
+<span class="px-md font-body-md">1</span>
+<button class="p-xs hover:text-secondary"><span class="material-symbols-outlined text-[20px]">add</span></button>
+</div>
+<button class="flex-1 bg-primary text-on-primary py-md px-lg rounded-full font-bold hover:bg-primary-container transition-all duration-300 transform active:scale-95 shadow-md flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined">shopping_bag</span>
+                            Add to Cart
+                        </button>
+</div>
+<button class="w-full border-1.5 border-primary text-primary py-md px-lg rounded-full font-bold hover:bg-surface-container-low transition-all duration-300 flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined">favorite</span>
+                        Add to Wishlist
+                    </button>
+</div>
+<!-- Shipping / Info -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-on-surface-variant">local_shipping</span>
+<div>
+<p class="font-bold text-body-md">Complimentary Shipping</p>
+<p class="text-label-sm text-on-surface-variant">On orders over $150</p>
+</div>
+</div>
+<div class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-on-surface-variant">lock</span>
+<div>
+<p class="font-bold text-body-md">Secure Transaction</p>
+<p class="text-label-sm text-on-surface-variant">256-bit SSL Encryption</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Detailed Tabs (Bento Style) -->
+<div class="mt-xl grid grid-cols-1 md:grid-cols-3 gap-lg">
+<div class="md:col-span-2 bg-surface-container-lowest p-lg rounded-lg shadow-[0px_4px_20px_rgba(44,62,80,0.04)] border border-surface-container">
+<h3 class="font-display-lg text-headline-lg text-primary mb-md">Carefully Selected Components</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-lg">
+<div class="space-y-xs">
+<h4 class="font-bold text-body-md text-secondary">Ashwagandha Extract</h4>
+<p class="text-on-surface-variant text-body-md">A potent adaptogen sourced from the hills of the Himalayas to manage environmental stress in pets.</p>
+</div>
+<div class="space-y-xs">
+<h4 class="font-bold text-body-md text-secondary">Cold-Pressed Hemp</h4>
+<p class="text-on-surface-variant text-body-md">Rich in essential fatty acids for a lustrous coat and robust inflammatory response.</p>
+</div>
+<div class="space-y-xs">
+<h4 class="font-bold text-body-md text-secondary">Maritime Pine Bark</h4>
+<p class="text-on-surface-variant text-body-md">Packed with proanthocyanidins to support cardiovascular health and cellular integrity.</p>
+</div>
+<div class="space-y-xs">
+<h4 class="font-bold text-body-md text-secondary">Artisanal Honey</h4>
+<p class="text-on-surface-variant text-body-md">Wild-harvested honey provides natural enzymes and a flavor profile they naturally crave.</p>
+</div>
+</div>
+</div>
+<div class="bg-primary text-on-primary p-lg rounded-lg flex flex-col justify-between overflow-hidden relative">
+<div class="relative z-10">
+<h3 class="font-display-lg text-headline-lg text-primary-fixed mb-md">Dosage Guide</h3>
+<ul class="space-y-md">
+<li class="flex justify-between items-center border-b border-on-primary-container pb-sm">
+<span class="font-label-sm">Small (Under 10kg)</span>
+<span class="font-bold">2 Drops</span>
+</li>
+<li class="flex justify-between items-center border-b border-on-primary-container pb-sm">
+<span class="font-label-sm">Medium (10-25kg)</span>
+<span class="font-bold">5 Drops</span>
+</li>
+<li class="flex justify-between items-center border-b border-on-primary-container pb-sm">
+<span class="font-label-sm">Large (25kg+)</span>
+<span class="font-bold">8 Drops</span>
+</li>
+</ul>
+</div>
+<div class="mt-lg">
+<p class="text-label-sm opacity-80">Always consult with your veterinarian before introducing new supplements to your pet's routine.</p>
+</div>
+<!-- Abstract visual element -->
+<div class="absolute -bottom-10 -right-10 w-40 h-40 bg-on-primary-container rounded-full opacity-10"></div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-highest rounded-t-xl mt-xl">
+<div class="flex flex-col md:flex-row justify-between items-start w-full px-margin-desktop py-xl max-w-[1440px] mx-auto gap-lg">
+<div class="space-y-md">
+<div class="text-headline-lg font-display-lg text-primary dark:text-primary-fixed">PAW &amp; COUTURE</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">Curating a legacy of health and style for the companions that make our houses homes.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-xl">
+<div class="space-y-sm">
+<h5 class="font-bold text-primary dark:text-primary-fixed uppercase tracking-wider text-label-sm">Shop</h5>
+<ul class="space-y-xs text-on-surface-variant text-body-md">
+<li><a class="hover:text-secondary transition-colors duration-200" href="#">New Arrivals</a></li>
+<li><a class="hover:text-secondary transition-colors duration-200" href="#">Collections</a></li>
+<li><a class="hover:text-secondary transition-colors duration-200" href="#">Heritage Items</a></li>
+</ul>
+</div>
+<div class="space-y-sm">
+<h5 class="font-bold text-primary dark:text-primary-fixed uppercase tracking-wider text-label-sm">Resources</h5>
+<ul class="space-y-xs text-on-surface-variant text-body-md">
+<li><a class="hover:text-secondary transition-colors duration-200" href="#">Pet Care Resources</a></li>
+<li><a class="hover:text-secondary transition-colors duration-200" href="#">Veterinary Advice</a></li>
+<li><a class="hover:text-secondary transition-colors duration-200" href="#">Newsletter Signup</a></li>
+</ul>
+</div>
+<div class="space-y-sm">
+<h5 class="font-bold text-primary dark:text-primary-fixed uppercase tracking-wider text-label-sm">Legacy</h5>
+<ul class="space-y-xs text-on-surface-variant text-body-md">
+<li><a class="hover:text-secondary transition-colors duration-200" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-secondary transition-colors duration-200" href="#">Terms of Service</a></li>
+<li><a class="hover:text-secondary transition-colors duration-200" href="#">Brand Story</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="px-margin-desktop py-lg border-t border-outline-variant max-w-[1440px] mx-auto flex justify-between items-center text-on-surface-variant font-label-sm text-label-sm">
+<span>© 2024 PAW &amp; COUTURE. Kindred Heritage.</span>
+<div class="flex gap-md">
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary">share</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary">contact_support</span>
+</div>
+</div>
+</footer>
+<script>
+        // Simple Gallery Logic
+        function updateImage(index) {
+            const mainImg = document.getElementById('main-product-image');
+            const thumbs = document.querySelectorAll('button[onclick^="updateImage"]');
+            
+            // This is illustrative for prompt injection
+            // Real implementation would swap SRCs
+            
+            thumbs.forEach((t, idx) => {
+                if (idx === index) {
+                    t.classList.add('border-primary');
+                    t.classList.remove('border-transparent');
+                } else {
+                    t.classList.remove('border-primary');
+                    t.classList.add('border-transparent');
+                }
+            });
+
+            // Re-trigger animation
+            mainImg.classList.remove('opacity-0');
+            mainImg.classList.add('opacity-100');
+        }
+
+        // Nav Scroll Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('main-nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled-nav', 'py-sm');
+                nav.classList.remove('py-md');
+            } else {
+                nav.classList.remove('scrolled-nav', 'py-sm');
+                nav.classList.add('py-md');
+            }
+        });
+    </script>
+</body></html>

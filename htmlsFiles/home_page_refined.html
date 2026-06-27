@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PAW &amp; COUTURE | Kindred Heritage</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;family=JetBrains+Mono:wght@500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=JetBrains+Mono:wght@100..900&amp;family=Manrope:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-on-surface": "#f3f0ef",
+                    "secondary-container": "#fed65b",
+                    "on-primary-fixed-variant": "#36485b",
+                    "error-container": "#ffdad6",
+                    "surface-variant": "#e5e2e1",
+                    "tertiary-container": "#3d3d38",
+                    "tertiary-fixed": "#e5e2db",
+                    "secondary-fixed-dim": "#e9c349",
+                    "secondary-fixed": "#ffe088",
+                    "outline": "#74777d",
+                    "background": "#fcf9f8",
+                    "surface-container-highest": "#e5e2e1",
+                    "surface-tint": "#4e6073",
+                    "surface-container-low": "#f6f3f2",
+                    "primary-fixed": "#d1e4fb",
+                    "on-primary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "inverse-surface": "#313030",
+                    "primary-fixed-dim": "#b5c8df",
+                    "tertiary-fixed-dim": "#c9c6c0",
+                    "on-tertiary-fixed-variant": "#474742",
+                    "on-primary-container": "#96a9be",
+                    "surface-bright": "#fcf9f8",
+                    "surface-dim": "#dcd9d9",
+                    "secondary": "#735c00",
+                    "outline-variant": "#c4c6cd",
+                    "surface": "#fcf9f8",
+                    "on-surface-variant": "#43474c",
+                    "on-surface": "#1c1b1b",
+                    "primary-container": "#2c3e50",
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "inverse-primary": "#b5c8df",
+                    "surface-container-high": "#eae7e7",
+                    "surface-container-lowest": "#ffffff",
+                    "primary": "#162839",
+                    "surface-container": "#f0eded",
+                    "on-secondary-container": "#745c00",
+                    "on-primary-fixed": "#091d2e",
+                    "tertiary": "#272723",
+                    "on-background": "#1c1b1b",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#a9a7a1",
+                    "on-secondary-fixed": "#241a00",
+                    "on-secondary-fixed-variant": "#574500",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#1c1c18"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "80px",
+                    "md": "24px",
+                    "sm": "12px",
+                    "margin-mobile": "16px",
+                    "xs": "4px",
+                    "gutter": "24px",
+                    "lg": "48px",
+                    "margin-desktop": "64px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Manrope"],
+                    "headline-lg": ["Manrope"],
+                    "body-md": ["Inter"],
+                    "label-sm": ["JetBrains Mono"],
+                    "display-lg": ["Manrope"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .kindred-shadow-1 { box-shadow: 0px 4px 20px rgba(44, 62, 80, 0.04); }
+        .kindred-shadow-2 { box-shadow: 0px 12px 32px rgba(44, 62, 80, 0.08); }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 bg-surface dark:bg-surface-container shadow-sm">
+<nav class="flex justify-between items-center w-full px-margin-desktop py-md max-w-[1440px] mx-auto">
+<div class="text-headline-lg font-display-lg font-bold text-primary dark:text-primary-fixed tracking-tight">
+                PAW &amp; COUTURE
+            </div>
+<div class="hidden md:flex items-center gap-lg">
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 font-body-md text-body-md transition-colors duration-200" href="#">Dogs</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-body-md text-body-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Cats</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-body-md text-body-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Birds</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-body-md text-body-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Small Pets</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-body-md text-body-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Pharmacy</a>
+</div>
+<div class="flex items-center gap-md">
+<div class="hidden lg:flex items-center bg-surface-container rounded-full px-sm py-xs border border-outline-variant/30">
+<span class="material-symbols-outlined text-on-surface-variant mr-xs">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-label-sm w-48" placeholder="Search curated collections..." type="text"/>
+</div>
+<button class="text-on-surface-variant hover:text-primary transition-transform active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-transform active:scale-95 duration-200 relative">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+<span class="absolute -top-1 -right-1 bg-secondary-container text-on-secondary-container text-[10px] font-bold rounded-full w-4 h-4 flex items-center justify-center">2</span>
+</button>
+</div>
+</nav>
+</header>
+<main>
+<!-- Cinematic Hero Section -->
+<section class="relative h-[870px] min-h-[600px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-10000 scale-105" data-alt="A serene, cinematic close-up of a majestic Afghan Hound wearing a bespoke deep navy velvet collar. The lighting is soft and golden, reminiscent of a high-end fashion editorial, set against a blurred background of a minimalist architectural interior with warm wooden accents and expansive windows. The overall aesthetic is one of quiet luxury, kindred heritage, and premium craftsmanship, using a sophisticated palette of deep blues and creamy whites." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDpG4Cvisx2qqao4pdt2zPgY244yjcND_tkDLR8iNJ238nS1a3mFnl0Aos-1Zwwt4OGOZG9FIc-9_Eb7tyt_jHeN-wfWom6g2d5yJPfrXdk-G48UAKj865uFVrC8r-C_tC5tXgSQhRkJyGHTsv3ef1RWNOLU869nu0M1fre-SUhFzbTqKc7A5H-CCdtB7jrSQz7afEYmTZV_90O0CsvZDWriMz7k7kNZze_QGlFnvbatF0UmjYKxq6M815CFgPW-8E6m7ACIj-R3FTf')">
+</div>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/40 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-[1440px] mx-auto px-margin-desktop">
+<div class="max-w-2xl text-white">
+<span class="inline-block font-label-sm text-label-sm uppercase tracking-widest mb-md bg-secondary-container/20 backdrop-blur-md px-md py-xs rounded-full text-secondary-fixed">Autumn Heritage Collection</span>
+<h1 class="font-display-lg text-display-lg leading-tight mb-lg drop-shadow-md">Elevated Comfort for <br/> Your Kindred Souls</h1>
+<p class="font-body-md text-body-md mb-xl text-surface-variant max-w-lg">Discover bespoke accessories and wellness rituals designed with ancestral warmth and modern sophistication.</p>
+<div class="flex flex-wrap gap-md">
+<button class="bg-primary text-on-primary px-xl py-md rounded-full font-body-md hover:bg-primary/90 transition-all kindred-shadow-2">Shop Collection</button>
+<button class="bg-white/10 backdrop-blur-lg border border-white/30 text-white px-xl py-md rounded-full font-body-md hover:bg-white/20 transition-all">Explore Heritage</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Curated Category Grid (Asymmetric Bento) -->
+<section class="py-xl max-w-[1440px] mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-lg gap-md">
+<div>
+<h2 class="font-display-lg text-headline-lg text-primary">Curation by Essence</h2>
+<p class="text-on-surface-variant mt-xs">Meticulously selected for the discerning pet owner.</p>
+</div>
+<button class="text-primary font-body-md border-b border-primary/20 pb-1 hover:border-primary transition-all">View All Categories</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-6 grid-rows-2 gap-gutter h-auto md:h-[600px]">
+<!-- Bento Item 1 -->
+<div class="md:col-span-2 lg:col-span-3 row-span-2 relative group overflow-hidden rounded-lg kindred-shadow-1">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A refined ginger cat lounging on a textured oatmeal-colored bouclé cushion. The room is a high-end minimalist apartment with soft sunlight filtering through sheer linen curtains. The image captures the essence of feline luxury and comfort, focusing on premium materials and a neutral, warm color palette that aligns with the Kindred Heritage aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAO72FjS6knOuT-3ue9oqsZqZdur1bozJZ0TGIeBHcPS7ihELTwQxS9c84TZA2voRbvqA0JxvKoMDrNXBVzACLiZrVizl_2W9QmLDo9_fnx-66OXvMsznhenrjBrI2oDADO5F-0_acd_mPjNuI4A_DgimjEXFbGPQbFLItafTRMryMifTJ4C2-5mQYQTv5Px4QKLP2Aep7XRj2_1PE5I7nU4-dbjeyc3BaocdhzhuDs5CUSJ9ASoDdL6FtP5ntSqh8r5Qxbhss2Wd38')">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-lg text-white">
+<h3 class="font-headline-lg text-headline-lg">Canine Couture</h3>
+<p class="text-body-md text-surface-variant mb-md">Tailored elegance for the modern walk.</p>
+<button class="flex items-center gap-xs font-label-sm uppercase tracking-wider text-secondary-fixed transition-all group-hover:translate-x-2">Shop Now <span class="material-symbols-outlined text-sm">arrow_forward</span></button>
+</div>
+</div>
+<!-- Bento Item 2 -->
+<div class="md:col-span-2 lg:col-span-3 row-span-1 relative group overflow-hidden rounded-lg kindred-shadow-1">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Close-up of premium leather and brass pet hardware. Handcrafted leather collars in deep mahogany and forest green are artistically arranged on a raw limestone surface. The lighting is moody and dramatic, highlighting the tactile texture of the leather and the shine of the hardware. The scene evokes a sense of heritage, durability, and timeless craftsmanship." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAkWVhhNotCs0FuRfhTcE1ToQ8hWBmVtlzCAaiBmXGna5D3-WklPbt49S4jrx71r48vFwY6MhWUUCXWAuoTdBqeVb3_25-X9R2YPz3x_tBvIIiBEaoUXXrQMLY-eD6SrySE-3MGvPa2i706kyjuOm41O2JL78kngzX30gpQAI5glZgHc9NfOsU5N3mcNubNSPETW0iF-71CjlVM6N5Xjx1MXDaa5iW0dCZT6fM4NkI0s197aNiajgGLPWecUL5jKQCxCAyWdBf-O0_D')">
+</div>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+<div class="absolute top-0 right-0 p-lg text-right">
+<h3 class="font-headline-lg text-headline-lg text-white">The Artisan Collection</h3>
+<span class="bg-secondary-container text-on-secondary-container px-sm py-xs rounded-full text-label-sm font-bold">New Arrival</span>
+</div>
+</div>
+<!-- Bento Item 3 -->
+<div class="md:col-span-1 lg:col-span-1.5 row-span-1 relative group overflow-hidden rounded-lg kindred-shadow-1">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A stylized portrait of a small dachshund wearing a miniature cashmere knit sweater in a soft taupe color. The dog is sitting on a vintage mahogany chair, looking directly at the camera with expressive eyes. The background is a clean, off-white wall with soft shadows, creating a sophisticated and cozy atmosphere that feels both modern and classic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC3gRcojjOQVY8czhYTnBaEk3upSQL2XIxhiX0pghf14355PhRPhLVcTncjU6N4SLUif8YLG0jVo_e1Yso4UNzYlFLcQi-Jb8a7_2geLwHjLanC-hmpuN_1YnuURepI3X3IHmF1GC0wF0VMd8eG9N7ZjTkW2zMG0z7hfNocTkQay3Df7qFmn99PihiitvfOC4HPVTdvReyTQ2yA7x91rhVxodqf-esAInU4L8gVXEsj0yEY0KWY_t8AKcZdwVrOdjFKm6V5DBu803cN')">
+</div>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors"></div>
+<div class="absolute bottom-0 left-0 p-md text-white">
+<h4 class="font-headline-lg text-body-md font-bold">Petite Luxury</h4>
+</div>
+</div>
+<!-- Bento Item 4 -->
+<div class="md:col-span-1 lg:col-span-1.5 row-span-1 relative group overflow-hidden rounded-lg kindred-shadow-1 bg-surface-container-low flex flex-col justify-center items-center p-lg text-center">
+<span class="material-symbols-outlined text-secondary-container text-5xl mb-md">spa</span>
+<h4 class="font-headline-lg text-headline-lg text-primary mb-xs">Holistic Wellness</h4>
+<p class="text-on-surface-variant text-label-sm mb-md">Botanical rituals for kindred spirits.</p>
+<button class="bg-primary text-on-primary w-full py-sm rounded-full font-body-md">Explore Pharmacy</button>
+</div>
+</div>
+</section>
+<!-- Curated Best Sellers -->
+<section class="py-xl bg-surface-container-low">
+<div class="max-w-[1440px] mx-auto px-margin-desktop">
+<div class="flex items-center justify-between mb-xl">
+<h2 class="font-display-lg text-headline-lg text-primary">Curated Best Sellers</h2>
+<div class="flex gap-sm">
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-white hover:border-primary transition-all shadow-sm">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-white hover:border-primary transition-all shadow-sm">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="flex overflow-x-auto no-scrollbar gap-gutter pb-md">
+<!-- Product Card 1 -->
+<div class="flex-none w-72 md:w-80 group">
+<div class="relative aspect-[3/4] rounded-lg overflow-hidden mb-md kindred-shadow-1 bg-white">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="A luxury ceramic water bowl for pets with a subtle marble texture and a brushed gold base. The bowl is positioned on a clean white surface with a single sprig of eucalyptus nearby, creating a spa-like, minimalist visual. The lighting is clean and bright, emphasizing the premium quality and design-forward nature of the product." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC68W4Hl1PtkKOiaOA0U5EqIusL4pvNTKzkU0D5euQkMg4qXPBYpi-9Nq9wdXQbhnFYEsBPNHkImnq5tdg7qdZqTtVz3jigepqhW0D5X9L-ib4NZBK8w0-YzHneF-5onGjZ4dt9OdKyPmQf4RPvCc0DLkzXraWZ7H0ET1-IouELW7UNRvxV26KG5qtOiL9h-53cdrmbLWdjpxBHTOL6I-_oqpsOHAapi8mvPLkBYAyDbPr_dGcoQXn4lDyViHFBXEsZIqx2CDzzQRJb')">
+</div>
+<button class="absolute bottom-md left-1/2 -translate-x-1/2 bg-white/90 backdrop-blur-md text-primary font-bold px-lg py-sm rounded-full opacity-0 group-hover:opacity-100 transition-all translate-y-4 group-hover:translate-y-0 kindred-shadow-2">
+                                Add to Cart
+                            </button>
+<span class="absolute top-md left-md bg-secondary text-white text-[10px] uppercase font-bold tracking-widest px-sm py-1 rounded-full">Limited</span>
+</div>
+<h4 class="font-body-md text-primary font-bold">The Carrera Marble Fountain</h4>
+<p class="text-on-surface-variant text-label-sm mb-xs">Kitchen &amp; Dining</p>
+<p class="text-primary font-label-sm font-bold">$185.00</p>
+</div>
+<!-- Product Card 2 -->
+<div class="flex-none w-72 md:w-80 group">
+<div class="relative aspect-[3/4] rounded-lg overflow-hidden mb-md kindred-shadow-1 bg-white">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="A premium quilted pet carrier in a sophisticated midnight blue shade, featuring leather handles and gold-tone hardware. The carrier is shown in a sunlit modern airport lounge or luxury hotel lobby setting, signaling its use for high-end travel. The material looks soft yet structural, suggesting both comfort for the pet and style for the owner." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuArv9ik01wAxqRmReEEHzxx4kjMsGynbD6GVz3naOmBJWR6E-vwykrHe8kPA2eIWAm09F9u4X3XAtKgA8Dip_vaPZA84C-O3azsLGERiDMgH_DkIhdgnbc3p0fFB5Fv3ulRYRRUhePw00plNdJzAEDffm_-9nECg-5ukXJDL_P9i7QXA1z04JusjRVBE-YtYYq3NjoPJ_AI2CTeA1E43HnDOeiLA1BRru08TIIiGoUfpbl6oqQzlnh-1KYafsepjChjOrKIaiIMC0Fn')">
+</div>
+<button class="absolute bottom-md left-1/2 -translate-x-1/2 bg-white/90 backdrop-blur-md text-primary font-bold px-lg py-sm rounded-full opacity-0 group-hover:opacity-100 transition-all translate-y-4 group-hover:translate-y-0 kindred-shadow-2">
+                                Add to Cart
+                            </button>
+</div>
+<h4 class="font-body-md text-primary font-bold">Midnight Traveler's Tote</h4>
+<p class="text-on-surface-variant text-label-sm mb-xs">Travel &amp; Outdoors</p>
+<p class="text-primary font-label-sm font-bold">$420.00</p>
+</div>
+<!-- Product Card 3 -->
+<div class="flex-none w-72 md:w-80 group">
+<div class="relative aspect-[3/4] rounded-lg overflow-hidden mb-md kindred-shadow-1 bg-white">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="A hand-knit dog sweater in a complex Aran pattern using cream-colored organic wool. The sweater is laid flat on a rustic wooden table with a vintage fountain pen and a leather-bound notebook nearby. The atmosphere is academic and nostalgic, reinforcing the heritage and quality of the brand's apparel line." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCut0SlR2h0pe1M5_-ofagQlqY07GPUh3DOvznS_ef7Af66DC3c_J5vqnaBn_v67L4mzSyF5TnCzMLWmsoM0zY1G027O2I4FaogypcLh0MU3-rjW0bbKzHXarCWJgPxleGtjOGpy3jZPyTUOOzqlqQ0mu5VoQ6RMP6yPV0f264oWzbMdxEP99nh3aujPMlzcEHadXOqmTTxlF1e3fWZ1OV5BYMISfAedWPL6Eep9oqxjZrpyCG0Ym6gX1eCK_ZSCRHOOLMg8G0OAo_f')">
+</div>
+<button class="absolute bottom-md left-1/2 -translate-x-1/2 bg-white/90 backdrop-blur-md text-primary font-bold px-lg py-sm rounded-full opacity-0 group-hover:opacity-100 transition-all translate-y-4 group-hover:translate-y-0 kindred-shadow-2">
+                                Add to Cart
+                            </button>
+</div>
+<h4 class="font-body-md text-primary font-bold">Aran Heritage Knit</h4>
+<p class="text-on-surface-variant text-label-sm mb-xs">Apparel</p>
+<p class="text-primary font-label-sm font-bold">$115.00</p>
+</div>
+<!-- Product Card 4 -->
+<div class="flex-none w-72 md:w-80 group">
+<div class="relative aspect-[3/4] rounded-lg overflow-hidden mb-md kindred-shadow-1 bg-white">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="A minimalist bird cage stand made of sleek black steel and light blonde wood. A colorful parrot sits elegantly on the perch. The scene is a modern Scandinavian-style living room with large Monstera plants and soft morning light. The design of the bird accessory is sculptural and integrates seamlessly into a high-end interior." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCZWT4ijocJsAh5oC3rTO_OTNsyidYfavDzKJa2B57_FngjSaq1thN_jK_SngT0zJKj3kKL32Cya2WI5gd1HorPF3qmfPwT7IqpRGSBC7KnFg2_VqHJPIaBj5KAQIaRo5QMBKJDcOd3fKRn82u-yix5r_I4JIGsRjte_T10Ceh2fd4XqMKmMyg-22a6Q9IBrUEiEFXKs0inOhl7zq7-WMTBsx1LZkqyul9tcid9fKfMjQ0ysfZOoF2g7t2FSyNifa2zKKutToamnBPK')">
+</div>
+<button class="absolute bottom-md left-1/2 -translate-x-1/2 bg-white/90 backdrop-blur-md text-primary font-bold px-lg py-sm rounded-full opacity-0 group-hover:opacity-100 transition-all translate-y-4 group-hover:translate-y-0 kindred-shadow-2">
+                                Add to Cart
+                            </button>
+</div>
+<h4 class="font-body-md text-primary font-bold">Scandi Avian Perch</h4>
+<p class="text-on-surface-variant text-label-sm mb-xs">Small Pets &amp; Birds</p>
+<p class="text-primary font-label-sm font-bold">$345.00</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Heritage Circle (Newsletter) -->
+<section class="py-xl relative overflow-hidden">
+<div class="absolute inset-0 z-0">
+
+</div>
+<div class="relative z-10 max-w-4xl mx-auto px-margin-desktop text-center bg-white/40 backdrop-blur-xl p-xl rounded-lg kindred-shadow-2 border border-white/50">
+<span class="material-symbols-outlined text-secondary text-4xl mb-md">local_library</span>
+<h2 class="font-display-lg text-display-lg text-primary mb-md">Join the Heritage Circle</h2>
+<p class="text-on-surface-variant font-body-md mb-xl max-w-xl mx-auto">Receive early access to limited artisanal drops, curated veterinary advice, and stories of kindred heritage delivered twice monthly.</p>
+<form class="flex flex-col sm:flex-row gap-sm max-w-lg mx-auto" onsubmit="event.preventDefault(); alert('Welcome to the circle.');">
+<input class="flex-grow bg-white/80 border-outline-variant/30 rounded-full px-lg py-md focus:ring-primary focus:border-primary transition-all outline-none" placeholder="Email address" required="" type="email"/>
+<button class="bg-primary text-on-primary px-xl py-md rounded-full font-body-md hover:bg-primary/90 transition-all kindred-shadow-1" type="submit">Subscribe</button>
+</form>
+<p class="mt-lg text-label-sm text-on-surface-variant/60">Respecting your privacy as we do our own. Unsubscribe anytime.</p>
+</div>
+</section>
+<!-- Values/Benefits Section -->
+<section class="py-xl border-t border-outline-variant/10">
+<div class="max-w-[1440px] mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-3 gap-xl">
+<div class="flex items-start gap-md">
+<div class="w-12 h-12 shrink-0 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed">workspace_premium</span>
+</div>
+<div>
+<h4 class="font-headline-lg text-body-md font-bold mb-xs">Bespoke Quality</h4>
+<p class="text-label-sm text-on-surface-variant">Each piece is hand-finished by master artisans across our global heritage workshops.</p>
+</div>
+</div>
+<div class="flex items-start gap-md">
+<div class="w-12 h-12 shrink-0 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed">medical_services</span>
+</div>
+<div>
+<h4 class="font-headline-lg text-body-md font-bold mb-xs">Vet-Curated</h4>
+<p class="text-label-sm text-on-surface-variant">Every wellness product is vetted by our board of leading integrative veterinarians.</p>
+</div>
+</div>
+<div class="flex items-start gap-md">
+<div class="w-12 h-12 shrink-0 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed">eco</span>
+</div>
+<div>
+<h4 class="font-headline-lg text-body-md font-bold mb-xs">Conscious Legacy</h4>
+<p class="text-label-sm text-on-surface-variant">Commitment to low-impact materials and fair-trade sourcing for future generations.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-highest rounded-t-xl overflow-hidden mt-xl">
+<div class="flex flex-col md:flex-row justify-between items-start w-full px-margin-desktop py-xl max-w-[1440px] mx-auto gap-lg">
+<div class="max-w-xs">
+<div class="text-headline-lg font-display-lg text-primary dark:text-primary-fixed mb-md">
+                    PAW &amp; COUTURE
+                </div>
+<p class="text-on-surface-variant text-body-md mb-lg">A modern legacy of curated pet lifestyle, honoring the deep bond between humans and their kindred companions.</p>
+<div class="flex gap-md">
+<a class="text-on-surface-variant hover:text-secondary transition-opacity opacity-80 hover:opacity-100" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="text-on-surface-variant hover:text-secondary transition-opacity opacity-80 hover:opacity-100" href="#">
+<span class="material-symbols-outlined">camera</span>
+</a>
+<a class="text-on-surface-variant hover:text-secondary transition-opacity opacity-80 hover:opacity-100" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-3 gap-xl">
+<div>
+<h5 class="font-label-sm text-primary uppercase font-bold mb-md">Collections</h5>
+<ul class="space-y-sm">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#">Canine Couture</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#">Feline Fine</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#">Artisan Beds</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#">Heritage Leathers</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-sm text-primary uppercase font-bold mb-md">The Brand</h5>
+<ul class="space-y-sm">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#">Our Heritage</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#">Sustainability</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#">Careers</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#">Press Room</a></li>
+</ul>
+</div>
+<div class="col-span-2 lg:col-span-1">
+<h5 class="font-label-sm text-primary uppercase font-bold mb-md">Support</h5>
+<ul class="space-y-sm">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#">Pet Care Resources</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#">Veterinary Advice</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors text-body-md" href="#">Shipping &amp; Returns</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="w-full px-margin-desktop py-lg border-t border-outline-variant/10 max-w-[1440px] mx-auto flex flex-col md:flex-row justify-between items-center gap-md">
+<p class="text-label-sm text-on-surface-variant">© 2024 PAW &amp; COUTURE. Kindred Heritage.</p>
+<div class="flex flex-wrap justify-center gap-md">
+<a class="text-label-sm text-on-surface-variant hover:text-primary" href="#">Privacy Policy</a>
+<a class="text-label-sm text-on-surface-variant hover:text-primary" href="#">Terms of Service</a>
+<a class="text-label-sm text-on-surface-variant hover:text-primary" href="#">Cookie Settings</a>
+</div>
+</div>
+</footer>
+<!-- Mobile Navigation Shell (Suppressed on large screens) -->
+<div class="fixed bottom-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-md md:hidden flex justify-around items-center py-md border-t border-outline-variant/10">
+<button class="flex flex-col items-center gap-xs text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Home</span>
+</button>
+<button class="flex flex-col items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined">explore</span>
+<span class="text-[10px] uppercase tracking-widest">Shop</span>
+</button>
+<button class="flex flex-col items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined">favorite</span>
+<span class="text-[10px] uppercase tracking-widest">Saved</span>
+</button>
+<button class="flex flex-col items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] uppercase tracking-widest">Profile</span>
+</button>
+</div>
+<script>
+        // Simple parallax and hover micro-interactions
+        document.addEventListener('mousemove', (e) => {
+            const amount = 5;
+            const x = (window.innerWidth / 2 - e.pageX) / 100 * amount;
+            const y = (window.innerHeight / 2 - e.pageY) / 100 * amount;
+            
+            const heroImage = document.querySelector('.scale-105');
+            if (heroImage) {
+                heroImage.style.transform = `scale(1.05) translate(${x}px, ${y}px)`;
+            }
+        });
+
+        // Horizontal scroll with buttons
+        const scrollContainer = document.querySelector('.no-scrollbar');
+        const scrollLeftBtn = document.querySelector('button:has(.material-symbols-outlined:contains("chevron_left"))');
+        const scrollRightBtn = document.querySelector('button:has(.material-symbols-outlined:contains("chevron_right"))');
+
+        if (scrollContainer) {
+            document.querySelectorAll('button').forEach(btn => {
+                if(btn.innerHTML.includes('chevron_left')) {
+                    btn.onclick = () => scrollContainer.scrollBy({ left: -320, behavior: 'smooth' });
+                }
+                if(btn.innerHTML.includes('chevron_right')) {
+                    btn.onclick = () => scrollContainer.scrollBy({ left: 320, behavior: 'smooth' });
+                }
+            });
+        }
+    </script>
+</body></html>

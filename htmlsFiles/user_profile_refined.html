@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PAW &amp; COUTURE | Gold Member Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;family=JetBrains+Mono:wght@500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=JetBrains+Mono:wght@100..900&amp;family=Manrope:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-on-surface": "#f3f0ef",
+                    "secondary-container": "#fed65b",
+                    "on-primary-fixed-variant": "#36485b",
+                    "error-container": "#ffdad6",
+                    "surface-variant": "#e5e2e1",
+                    "tertiary-container": "#3d3d38",
+                    "tertiary-fixed": "#e5e2db",
+                    "secondary-fixed-dim": "#e9c349",
+                    "secondary-fixed": "#ffe088",
+                    "outline": "#74777d",
+                    "background": "#fcf9f8",
+                    "surface-container-highest": "#e5e2e1",
+                    "surface-container-low": "#f6f3f2",
+                    "primary-fixed": "#d1e4fb",
+                    "on-primary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "inverse-surface": "#313030",
+                    "primary-fixed-dim": "#b5c8df",
+                    "tertiary-fixed-dim": "#c9c6c0",
+                    "on-tertiary-fixed-variant": "#474742",
+                    "on-primary-container": "#96a9be",
+                    "surface-bright": "#fcf9f8",
+                    "surface-dim": "#dcd9d9",
+                    "secondary": "#735c00",
+                    "outline-variant": "#c4c6cd",
+                    "surface": "#fcf9f8",
+                    "on-surface-variant": "#43474c",
+                    "on-surface": "#1c1b1b",
+                    "primary-container": "#2c3e50",
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "inverse-primary": "#b5c8df",
+                    "surface-container-high": "#eae7e7",
+                    "surface-container-lowest": "#ffffff",
+                    "primary": "#162839",
+                    "surface-container": "#f0eded",
+                    "on-secondary-container": "#745c00",
+                    "on-primary-fixed": "#091d2e",
+                    "tertiary": "#272723",
+                    "on-background": "#1c1b1b",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#a9a7a1",
+                    "on-secondary-fixed": "#241a00",
+                    "on-secondary-fixed-variant": "#574500",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#1c1c18"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "80px",
+                    "md": "24px",
+                    "sm": "12px",
+                    "margin-mobile": "16px",
+                    "xs": "4px",
+                    "gutter": "24px",
+                    "lg": "48px",
+                    "margin-desktop": "64px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Manrope"],
+                    "headline-lg": ["Manrope"],
+                    "body-md": ["Inter"],
+                    "label-sm": ["JetBrains Mono"],
+                    "display-lg": ["Manrope"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #fcf9f8; font-family: 'Inter', sans-serif; color: #1c1b1b; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; vertical-align: middle; }
+        .elevation-1 { shadow: 0px 4px 20px rgba(44, 62, 80, 0.04); }
+        .elevation-2 { shadow: 0px 12px 32px rgba(44, 62, 80, 0.08); }
+        .glass-card { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #e5e2e1; border-radius: 10px; }
+    </style>
+</head>
+<body class="min-h-screen">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 bg-surface dark:bg-surface-container shadow-[0px_4px_20px_rgba(44,62,80,0.04)]">
+<nav class="flex justify-between items-center w-full px-margin-desktop py-md max-w-[1440px] mx-auto">
+<div class="text-headline-lg font-display-lg font-bold text-primary dark:text-primary-fixed">PAW &amp; COUTURE</div>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-body-md text-body-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Dogs</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-body-md text-body-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Cats</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-body-md text-body-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Birds</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-body-md text-body-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Small Pets</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-body-md text-body-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Pharmacy</a>
+</div>
+<div class="flex gap-md items-center">
+<div class="hidden lg:flex relative items-center">
+<span class="material-symbols-outlined absolute left-sm text-outline">search</span>
+<input class="pl-xl pr-md py-sm bg-surface-container rounded-full border-none focus:ring-2 ring-primary w-64 text-body-md" placeholder="Search heritage collections..." type="text"/>
+</div>
+<button class="material-symbols-outlined text-primary scale-95 transition-transform duration-200" data-icon="person">person</button>
+<button class="material-symbols-outlined text-primary scale-95 transition-transform duration-200" data-icon="shopping_cart">shopping_cart</button>
+</div>
+</nav>
+</header>
+<main class="max-w-[1440px] mx-auto px-margin-desktop py-lg grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Sidebar Navigation -->
+<aside class="md:col-span-3 flex flex-col gap-md">
+<div class="bg-surface-container-lowest rounded-lg p-md shadow-[0px_4px_20px_rgba(44,62,80,0.04)]">
+<div class="flex items-center gap-sm mb-lg">
+<div class="w-16 h-16 rounded-full overflow-hidden border-2 border-secondary-fixed">
+<img class="w-full h-full object-cover" data-alt="Professional studio portrait of a sophisticated person in a high-end luxury interior, soft cinematic lighting, neutral heritage tones, high-fashion aesthetic, 8k resolution." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_COc3y5_-GpicVuruQb6MadOlxVjP4duGA2nkYv4_2ZONUDIxY9_hLxBKSoH756HGZvzAZ0w_OpZYemre0qNOmo4IBBdXx2weoFse2gZeubaMtVh6Xjpv_3oDVl6rmmd8ATYuRSxMY_meN06DcMmWRNAxaNDi4Pq1GqvM1JTgXTwooGm8UWQd2OrYjpSIQhFzRz3wx8_SXKCDlOMrtn7Bp9GLBSrr2WrEcB6cT8pgRT61LaMfcwkxVzR3EQ40vkTA2balqGwpNsEy"/>
+</div>
+<div>
+<h2 class="font-headline-lg text-[20px] leading-tight text-primary">Julian Thorne</h2>
+<span class="px-sm py-xs bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm rounded-full">GOLD MEMBER</span>
+</div>
+</div>
+<nav class="flex flex-col gap-xs">
+<a class="flex items-center gap-sm px-md py-sm rounded-full bg-primary-container text-white transition-all" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-body-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-sm px-md py-sm rounded-full text-on-surface-variant hover:bg-surface-container transition-all" href="#">
+<span class="material-symbols-outlined">package_2</span>
+<span class="font-body-md">My Orders</span>
+</a>
+<a class="flex items-center gap-sm px-md py-sm rounded-full text-on-surface-variant hover:bg-surface-container transition-all" href="#">
+<span class="material-symbols-outlined">pets</span>
+<span class="font-body-md">My Pets</span>
+</a>
+<a class="flex items-center gap-sm px-md py-sm rounded-full text-on-surface-variant hover:bg-surface-container transition-all" href="#">
+<span class="material-symbols-outlined">location_on</span>
+<span class="font-body-md">Addresses</span>
+</a>
+<a class="flex items-center gap-sm px-md py-sm rounded-full text-on-surface-variant hover:bg-surface-container transition-all" href="#">
+<span class="material-symbols-outlined">credit_card</span>
+<span class="font-body-md">Payment Methods</span>
+</a>
+<div class="h-px bg-outline-variant my-sm"></div>
+<a class="flex items-center gap-sm px-md py-sm rounded-full text-on-surface-variant hover:bg-surface-container transition-all" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-body-md">Settings</span>
+</a>
+</nav>
+</div>
+<!-- Concierge CTA -->
+<div class="bg-primary p-lg rounded-lg text-white relative overflow-hidden group">
+
+<div class="relative z-10">
+<h3 class="font-headline-lg text-[24px] mb-sm">Private Concierge</h3>
+<p class="font-body-md text-on-primary-container mb-md opacity-90">Expert advice for your pet's lifestyle, available 24/7.</p>
+<button class="w-full py-sm bg-white text-primary rounded-full font-bold hover:scale-[1.02] transition-transform">Contact Concierge</button>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<section class="md:col-span-9 flex flex-col gap-gutter">
+<!-- Membership Status & Welcome -->
+<div class="flex flex-col md:flex-row gap-gutter">
+<div class="flex-1 bg-surface-container-lowest rounded-lg p-lg shadow-[0px_4px_20px_rgba(44,62,80,0.04)]">
+<div class="flex justify-between items-start mb-md">
+<div>
+<h1 class="font-display-lg text-[32px] text-primary">Welcome Back, Julian.</h1>
+<p class="font-body-md text-on-surface-variant mt-xs">Your tailored heritage selection is ready for viewing.</p>
+</div>
+</div>
+<div class="mt-lg">
+<div class="flex justify-between items-end mb-xs">
+<span class="font-label-sm text-secondary uppercase tracking-widest">Platinum Tier Progress</span>
+<span class="font-body-md font-bold text-primary">1,240 / 2,000 pts</span>
+</div>
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container w-[62%] rounded-full shadow-[0_0_10px_rgba(254,214,91,0.5)]"></div>
+</div>
+<p class="text-label-sm text-on-surface-variant mt-sm">You are 760 points away from unlocking <span class="font-bold">Platinum Concierge</span> benefits.</p>
+</div>
+</div>
+<div class="md:w-64 bg-surface-container-low rounded-lg p-lg flex flex-col items-center justify-center text-center">
+<div class="w-16 h-16 rounded-full bg-secondary-container flex items-center justify-center mb-sm">
+<span class="material-symbols-outlined text-on-secondary-fixed text-4xl" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<span class="font-label-sm text-on-surface-variant">NEXT REWARD</span>
+<p class="font-headline-lg text-[18px] text-primary mt-xs">Free Tailored Bedding</p>
+</div>
+</div>
+<!-- Dashboard Stats Bento -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter">
+<div class="bg-surface-container-lowest p-md rounded-lg shadow-[0px_4px_20px_rgba(44,62,80,0.04)] border-l-4 border-secondary-fixed">
+<p class="font-label-sm text-on-surface-variant">TOTAL SAVINGS</p>
+<p class="font-headline-lg text-[24px] text-primary mt-xs">$482.00</p>
+</div>
+<div class="bg-surface-container-lowest p-md rounded-lg shadow-[0px_4px_20px_rgba(44,62,80,0.04)] border-l-4 border-primary-fixed">
+<p class="font-label-sm text-on-surface-variant">ORDERS THIS YEAR</p>
+<p class="font-headline-lg text-[24px] text-primary mt-xs">14</p>
+</div>
+<div class="bg-surface-container-lowest p-md rounded-lg shadow-[0px_4px_20px_rgba(44,62,80,0.04)] border-l-4 border-tertiary-fixed">
+<p class="font-label-sm text-on-surface-variant">PET BIRTHDAYS</p>
+<p class="font-headline-lg text-[24px] text-primary mt-xs">May 12</p>
+</div>
+</div>
+<!-- Recent Orders Section -->
+<div class="bg-surface-container-lowest rounded-lg p-lg shadow-[0px_4px_20px_rgba(44,62,80,0.04)]">
+<div class="flex justify-between items-center mb-lg">
+<h3 class="font-headline-lg text-[24px] text-primary">Recent Orders</h3>
+<button class="text-primary font-bold hover:underline font-body-md">View All</button>
+</div>
+<div class="flex flex-col gap-md">
+<!-- Order Item 1 -->
+<div class="group flex flex-col md:flex-row items-center gap-md p-md rounded-lg border border-surface-variant hover:border-primary transition-all">
+<div class="w-24 h-24 bg-surface rounded-lg overflow-hidden shrink-0">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="A high-end luxury leather dog collar with gold-plated buckles, resting on a velvet cushion, soft moody studio lighting, warm tones, product photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1FoJICByI9001qfn4dSk7LRT_AP32eWUWBv4yM6SUbZOjLD_1R7fMhtBWPNYs5fyAHhDyGPkf8A2EsfVJOueV2P-cwcArJ5keVKJSgb22Jj885V3DDp5Uk1G9qUBQTI-lwj0d28vrfp_3XvvPPw7tV5yMSeRfU96eGykNCZBPKDquDPX6OiRMX9o-XKBVCT4H2ps5t9yV2YyHlprBBQIAaiTUOftU_IJePGPPebwRePMr6OBHd1jGUl6kuQ_31z-NSTlat_wY7lL7"/>
+</div>
+<div class="flex-1 flex flex-col gap-xs">
+<div class="flex justify-between">
+<span class="font-label-sm text-on-surface-variant">Order #PC-88291 • Nov 12, 2023</span>
+<span class="px-sm py-xs bg-green-100 text-green-800 rounded-full text-label-sm font-bold">DELIVERED</span>
+</div>
+<h4 class="font-headline-lg text-[18px] text-primary">Heritage Leather Collar - Noir Edition</h4>
+<p class="font-body-md text-on-surface-variant">Size: Medium • Qty: 1</p>
+</div>
+<div class="flex gap-sm w-full md:w-auto">
+<button class="flex-1 md:flex-none px-md py-sm rounded-full bg-primary text-white font-bold text-body-md hover:opacity-90 transition-opacity">Reorder</button>
+<button class="flex-1 md:flex-none px-md py-sm rounded-full border border-primary text-primary font-bold text-body-md hover:bg-primary hover:text-white transition-all">Details</button>
+</div>
+</div>
+<!-- Order Item 2 -->
+<div class="group flex flex-col md:flex-row items-center gap-md p-md rounded-lg border border-surface-variant hover:border-primary transition-all">
+<div class="w-24 h-24 bg-surface rounded-lg overflow-hidden shrink-0">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="Premium organic cat treats in a minimalist designer glass jar, soft natural morning light filtering through a window, elegant lifestyle pet brand photography, high-key lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDN1uXOUKeF0_FToNE7_9KVS4Yg4MY80xFu2VMVWmBrFjFRbUHwb97bK_LC2FjIU-c6S-Ec_UkBiSC1KhyDqSo4Z6s-SISzYynUtzFEd6oYzMN7P2WxzkEqkduiUv2YkXZzd8hcy53tGX9O30yCf6XiP3Hpm5cCWgjc0ffu_sjMNypxHRDK-sld_LCoU_MWxRDq5rhstq9JCO3ZW6jm6eED1_OGsOssjyLbN076XcSwH5q5RwentXqlxE5GD7pTqNAGxfcZ37aUAe6s"/>
+</div>
+<div class="flex-1 flex flex-col gap-xs">
+<div class="flex justify-between">
+<span class="font-label-sm text-on-surface-variant">Order #PC-88104 • Nov 08, 2023</span>
+<span class="px-sm py-xs bg-blue-100 text-blue-800 rounded-full text-label-sm font-bold">SHIPPED</span>
+</div>
+<h4 class="font-headline-lg text-[18px] text-primary">Gourmet Salmon Treats - Gold Tin</h4>
+<p class="font-body-md text-on-surface-variant">3-Pack Bundle • Qty: 1</p>
+</div>
+<div class="flex gap-sm w-full md:w-auto">
+<button class="flex-1 md:flex-none px-md py-sm rounded-full bg-primary text-white font-bold text-body-md hover:opacity-90 transition-opacity">Track Order</button>
+<button class="flex-1 md:flex-none px-md py-sm rounded-full border border-primary text-primary font-bold text-body-md hover:bg-primary hover:text-white transition-all">Details</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Pet Profiles Cards -->
+<div>
+<h3 class="font-headline-lg text-[24px] text-primary mb-lg">My Kindred Pets</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+<div class="bg-surface-container-lowest p-lg rounded-lg shadow-[0px_4px_20px_rgba(44,62,80,0.04)] relative overflow-hidden">
+<div class="flex items-center gap-md relative z-10">
+<div class="w-20 h-20 rounded-full overflow-hidden border-2 border-secondary-fixed">
+<img class="w-full h-full object-cover" data-alt="Close up of a regal Golden Retriever wearing a classic silk scarf, looking majestic in an English manor setting, high-end lifestyle pet photography, soft bokeh background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYT-rN1OFwJPoWqMm9502phh3IyuoH9T1b41PyL7mf0EfAQ9HFNGdlGb7LEBWRK24Hf19mWou56RlsfytIkfiNFA8Phy9cBUEyotzqGrTruhwSDKVmmL9wUO7eCxRDI5TBVTcXF3K8LISPMe3E5iPWauVOwj4PtBI6HGEEorei0QLil_f9iQuNwJc8XAMFHrJEw4J3fBuRmfmTM8w8oNPo9_ksRDEE24Bf8hr9ckVbgM4lWYwA1qx2feq7tc2afP9cBu3cxZ_42Jot"/>
+</div>
+<div>
+<h4 class="font-headline-lg text-[20px] text-primary">Apollo</h4>
+<p class="text-label-sm text-on-surface-variant">Golden Retriever • 4 Years</p>
+</div>
+</div>
+<div class="mt-md flex gap-sm relative z-10">
+<button class="px-md py-sm bg-surface-container rounded-full text-primary font-bold text-body-md">Medical Log</button>
+<button class="px-md py-sm bg-surface-container rounded-full text-primary font-bold text-body-md">Edit Profile</button>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-lg rounded-lg shadow-[0px_4px_20px_rgba(44,62,80,0.04)] flex items-center justify-center border-2 border-dashed border-outline-variant hover:border-primary transition-colors cursor-pointer group">
+<div class="text-center group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-outline text-4xl mb-sm">add_circle</span>
+<p class="font-bold text-primary">Add a New Pet</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-highest mt-xl">
+<div class="flex flex-col md:flex-row justify-between items-start w-full px-margin-desktop py-xl max-w-[1440px] mx-auto gap-lg">
+<div class="flex flex-col gap-md">
+<div class="text-headline-lg font-display-lg text-primary dark:text-primary-fixed">PAW &amp; COUTURE</div>
+<p class="font-body-md text-on-surface-variant max-w-sm">Curating the finest heritage essentials for your kindred companions. Crafted with legacy, designed for the modern pet.</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-sm">© 2024 PAW &amp; COUTURE. Kindred Heritage.</p>
+</div>
+<div class="grid grid-cols-2 gap-xl">
+<div class="flex flex-col gap-sm">
+<h5 class="font-bold text-primary font-body-md">Resources</h5>
+<a class="font-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Pet Care Resources</a>
+<a class="font-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Veterinary Advice</a>
+<a class="font-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Newsletter Signup</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h5 class="font-bold text-primary font-body-md">Legal</h5>
+<a class="font-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- Interactive Layer for Dashboard Micro-interactions -->
+<script>
+        document.querySelectorAll('button, a').forEach(el => {
+            el.addEventListener('mousedown', () => {
+                el.style.transform = 'scale(0.98)';
+            });
+            el.addEventListener('mouseup', () => {
+                el.style.transform = 'scale(1)';
+            });
+            el.addEventListener('mouseleave', () => {
+                el.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body></html>
