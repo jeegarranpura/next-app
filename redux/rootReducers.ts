@@ -9,6 +9,7 @@ import productReducer from '../slices/productSlice';
 // apis 
 import { authApi } from "@/queries/authApis";
 import { productApi } from "@/queries/productApis";
+import { orderApi } from "@/queries/orderApis";
 
 
 export const rootReducer = combineReducers({
@@ -21,10 +22,12 @@ export const rootReducer = combineReducers({
 
 
     [authApi.reducerPath]: authApi.reducer,
-    [productApi.reducerPath]: productApi.reducer
+    [productApi.reducerPath]: productApi.reducer,
+    [orderApi.reducerPath]: orderApi.reducer
 });
 
 export const concateMiddleware = [
     authApi.middleware,
-    productApi.middleware
+    productApi.middleware,
+    orderApi.middleware
 ]

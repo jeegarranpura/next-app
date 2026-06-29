@@ -1,4 +1,3 @@
-import { Product } from "@/types/producst";
 import { createApi, fetchBaseQuery } from "@reduxjs/toolkit/query/react";
 
 export const productApi = createApi({

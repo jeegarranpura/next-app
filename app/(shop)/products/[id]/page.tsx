@@ -33,6 +33,7 @@ export default function ProductDetailPage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-xl">
           <ProductGallery images={selectedProduct.images} />
           <ProductInfo
+            productId={selectedProduct.id}
             name={selectedProduct.title}
             price={selectedProduct.price}
             description={selectedProduct.description}

@@ -1,8 +1,10 @@
 "use client";
 
 import { useState } from "react";
+import { useCreateOrderMutation, useVerifyOrderMutation } from "@/queries/orderApis";
 
 interface ProductInfoProps {
+  productId: number;
   name: string;
   price: number;
   description: string;
@@ -15,6 +17,7 @@ interface ProductInfoProps {
 }
 
 export default function ProductInfo({
+  productId,
   name,
   price,
   description,
@@ -26,6 +29,76 @@ export default function ProductInfo({
   returnPolicy,
 }: ProductInfoProps) {
   const [quantity, setQuantity] = useState(1);
+
+  const [createOrder, { data, isLoading, error, isSuccess }] =
+    useCreateOrderMutation();
+    const [verifyOrder, { data: verifyData, isLoading: verifyLoading, error: verifyError, isSuccess: verifySuccess }] = useVerifyOrderMutation()
+  const handleCreateOrder = async () => {
+    try {
+      console.log('quantity', quantity);
+      console.log('productId', productId);
+      console.log('price', price);
+      const response = await createOrder({
+        productId: productId,
+        amount: Number((quantity * price).toFixed(0)),
+      });
+
+      if (response.data) {
+        console.log("response", response.data);
+        console.log('process.env.RAZORPAY_TEST_KEY', process.env.NEXT_PUBLIC_RAZORPAY_TEST_KEY)
+        const orderId = response.data.order.id;
+        const amount = Number(response.data.order.amount);
+        const options = {
+          key: process.env.NEXT_PUBLIC_RAZORPAY_TEST_KEY, // Enter the Key ID generated from the Dashboard
+          amount: amount, // Amount is in currency subunits.
+          currency: "INR",
+          name: "Acme Corp",
+          description: "Test Transaction",
+          image: "https://example.com/your_logo",
+          order_id: orderId, //This is a sample Order ID. Pass the `id` obtained in the response of Step 1
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
+          handler: async function (response: any) {
+            const verifyOrderRes = await verifyOrder({
+              orderId: response.razorpay_order_id,
+              paymentId: response.razorpay_payment_id,
+              signature: response.razorpay_signature,
+            });
+            if (verifyOrderRes.data) {
+              console.log("verifyOrder success", verifyOrderRes.data);
+            } else {
+              console.log("verifyOrder error", verifyOrderRes.error);
+              alert(verifyOrderRes.error);
+            }
+          },
+          prefill: {
+            name: "Gaurav Kumar",
+            email: "gaurav.kumar@example.com",
+            contact: "+919876543210",
+          },
+          notes: {
+            address: "Razorpay Corporate Office",
+          },
+          theme: {
+            color: "#3399cc",
+          },
+        };
+        const rzp1 = new window.Razorpay(options);
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any
+        rzp1.on("payment.failed", function (response: any) {
+          alert(response.error.code);
+          alert(response.error.description);
+          alert(response.error.source);
+          alert(response.error.step);
+          alert(response.error.reason);
+          alert(response.error.metadata.order_id);
+          alert(response.error.metadata.payment_id);
+        });
+        rzp1.open();
+      }
+    } catch (error) {
+      console.log("error", error);
+    }
+  };
 
   return (
     <div className="lg:col-span-5 flex flex-col gap-lg">
@@ -64,7 +137,7 @@ export default function ProductInfo({
           {description}
         </p>
       </div>
-     
+
       <div className="flex flex-wrap gap-md py-md border-y border-outline-variant">
         {[
           { icon: "license", label: warrantyInformation },
@@ -109,8 +182,13 @@ export default function ProductInfo({
             type="button"
             className="flex-1 bg-primary text-on-primary py-md px-lg rounded-full font-bold hover:bg-primary-container transition-all duration-300 transform active:scale-95 shadow-md flex items-center justify-center gap-sm"
           >
-            <span className="material-symbols-outlined">shopping_bag</span>
-            Add to Cart
+            <span
+              className="material-symbols-outlined"
+              onClick={handleCreateOrder}
+            >
+              shopping_bag
+            </span>
+            Add to Carts
           </button>
         </div>
         <button
